@@ -51,3 +51,7 @@ docker compose up -d --build
 pip install -r requirements.txt pytest pytest-asyncio
 python -m pytest -q
 ```
+
+## 라이선스
+
+[MIT](LICENSE)
