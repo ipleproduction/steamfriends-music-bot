@@ -1,0 +1,4 @@
+discord.py[voice]==2.7.1
+# discord.py 2.7.1 cannot start encryption with davey 0.2, and listeners hear nothing.
+davey==0.1.7
+yt-dlp[default]

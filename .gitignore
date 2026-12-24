@@ -1,0 +1,7 @@
+secrets/
+private/
+assets/
+.venv/
+__pycache__/
+.pytest_cache/
+*.env

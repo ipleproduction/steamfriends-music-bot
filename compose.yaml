@@ -1,0 +1,16 @@
+name: steamfriends-music
+
+services:
+  bot:
+    build: .
+    image: steamfriends-music-bot:local
+    restart: unless-stopped
+    env_file: bot.env
+    init: true
+    mem_limit: 768m
+    stop_grace_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "2"
