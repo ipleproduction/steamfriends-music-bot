@@ -26,7 +26,7 @@ CARD_SECONDS = 5
 BROKEN_SECONDS = 3  # a longer song that ends this fast did not really play
 PREPARED_SECONDS = 3600  # stream addresses stop working after some hours
 FFMPEG_BEFORE = "-rw_timeout 15000000 -reconnect 1 -reconnect_streamed 1 -reconnect_delay_max 5"
-FFMPEG_OPTIONS = "-vn -filter:a volume=0.4"
+FFMPEG_OPTIONS = "-vn -filter:a volume=0.2"
 
 
 # Separate from the default pool, which Discord connections need for name lookups.
